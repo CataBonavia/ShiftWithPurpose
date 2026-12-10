@@ -1,0 +1,384 @@
+﻿<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <!-- Google Analytics — loads only after cookie consent -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    function swp_loadGA() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NR1ZB5W4N5';
+      document.head.appendChild(s);
+      s.onload = function() { gtag('js', new Date()); gtag('config', 'G-NR1ZB5W4N5'); };
+    }
+    if (localStorage.getItem('swp_cookie_consent') === 'accepted') { swp_loadGA(); }
+  </script>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png" />
+  <link rel="shortcut icon" href="images/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>&ldquo;Please tell her not to say that&rdquo;: what a CRM can&rsquo;t fix | SHiFT with Purpose</title>
+  <meta name="description" content="A CEO didn't want to hear that their new CRM needed changing. What moves in with every new system, the questions to ask before you buy, and a simple sticky-note exercise to start with your team." />
+  <link rel="canonical" href="https://www.shiftwithpurpose.com.au/blog-please-tell-her-not-to-say-that.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.shiftwithpurpose.com.au/blog-please-tell-her-not-to-say-that.html" />
+  <meta property="og:title" content="&ldquo;Please tell her not to say that&rdquo;: what a CRM can&rsquo;t fix | SHiFT with Purpose" />
+  <meta property="og:description" content="A new CRM can move your problems somewhere prettier. Here's what to map before you buy any new software." />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .article-header { background: var(--color-lavender); padding: 72px 0 64px; }
+    .article-header__inner { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    .article-back { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 600; color: var(--color-primary); text-decoration: none; margin-bottom: 28px; transition: opacity 0.15s; }
+    .article-back:hover { opacity: 0.7; }
+    .article-meta { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; margin-top: 24px; }
+    .article-meta__author { display: flex; align-items: center; gap: 10px; }
+    .article-meta__avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--color-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .article-meta__avatar span { font-size: 0.72rem; color: white; font-weight: 700; }
+    .article-meta__name { font-size: 0.88rem; font-weight: 600; color: var(--color-navy); }
+    .article-meta__detail { font-size: 0.82rem; color: var(--color-text-mid); }
+    .article-body { padding: 64px 0 80px; }
+    .article-body__inner { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+    .article-body__inner p { font-size: 1.05rem; line-height: 1.78; color: var(--color-navy); margin-bottom: 1.4em; }
+    .article-body__inner p.lead { font-size: 1.18rem; line-height: 1.65; color: var(--color-navy); font-weight: 500; }
+    .article-body__inner h2 { font-size: 1.35rem; color: var(--color-navy); margin: 2em 0 0.6em; line-height: 1.3; }
+    .article-body__inner h3 { font-size: 1.1rem; color: var(--color-primary); margin: 1.6em 0 0.5em; font-style: italic; font-weight: 600; }
+    .article-body__inner ul { margin: 0 0 1.4em 1.2em; }
+    .article-body__inner ul li { font-size: 1.05rem; line-height: 1.78; color: var(--color-navy); margin-bottom: 0.5em; }
+    .article-body__inner ol { margin: 0 0 1.4em 1.2em; }
+    .article-body__inner ol li { font-size: 1.05rem; line-height: 1.78; color: var(--color-navy); margin-bottom: 0.75em; }
+    .article-body__inner strong { color: var(--color-navy); }
+    .article-divider { border: none; border-top: 1px solid #ddd5ec; margin: 44px 0; }
+    .article-sign-off { font-style: italic; color: var(--color-primary); font-weight: 600; }
+    .article-author-sign { font-weight: 700; margin-top: 4px !important; }
+    .article-pullquote { background: var(--color-navy); border-radius: var(--radius-lg); padding: 32px 36px; margin: 40px 0; }
+    .article-pullquote p { color: var(--color-sage) !important; font-size: 1.1rem !important; font-weight: 600; font-style: italic; margin: 0 !important; line-height: 1.6 !important; }
+    .subscribe-banner { background: var(--color-navy); padding: 64px 0; }
+    .subscribe-banner__inner { max-width: 560px; margin: 0 auto; padding: 0 24px; text-align: center; }
+    .subscribe-banner__heading { color: var(--color-white); margin-top: 12px; margin-bottom: 16px; }
+    .subscribe-banner__body { color: rgba(255,255,255,0.72); margin-bottom: 32px; }
+    .subscribe-banner__form { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+    .subscribe-banner__input { flex: 1; min-width: 220px; padding: 13px 18px; border-radius: 6px; border: none; font-size: 0.95rem; font-family: inherit; color: var(--color-navy); }
+    .subscribe-banner__microcopy { margin-top: 12px; font-size: 0.78rem; color: rgba(255,255,255,0.38); }
+    .share-strip { display: flex; align-items: center; gap: 16px; padding: 28px 0; border-top: 1px solid #e8e2f0; border-bottom: 1px solid #e8e2f0; margin: 48px 0 0; flex-wrap: wrap; }
+    .share-strip__label { font-size: 0.82rem; font-weight: 600; color: var(--color-text-mid); }
+    .share-strip__link { display: inline-block; padding: 7px 18px; border-radius: 100px; border: 1.5px solid var(--color-primary); font-size: 0.82rem; font-weight: 600; color: var(--color-primary); text-decoration: none; transition: background 0.15s, color 0.15s; }
+    .share-strip__link:hover { background: var(--color-primary); color: white; }
+    .service-cta { background: #f5f2f8; padding: 64px 0; }
+    .service-cta__inner { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+    .service-cta__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    @media (max-width: 640px) { .service-cta__grid { grid-template-columns: 1fr; } }
+    .service-cta__card { background: var(--color-white); border-radius: var(--radius-lg); padding: 32px; border: 1px solid var(--color-border); }
+    .service-cta__card--navy { background: var(--color-navy); }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="images/logo-light.png" alt="SHiFT with Purpose" style="height:44px;" />
+      </a>
+      <ul class="nav__links">
+        <li><a href="about.html">About</a></li>
+        <li>
+          <a href="methodology.html" class="has-dropdown">Methodology</a>
+          <ul class="nav__dropdown">
+            <li><a href="methodology.html#shift-method">SHiFT Method</a></li>
+            <li><a href="methodology.html#think-then-ai">Think Then AI</a></li>
+            <li><a href="methodology.html#experience-architecture-framework">Experience Architecture Framework</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="services.html" class="has-dropdown">Services</a>
+          <ul class="nav__dropdown">
+            <li><a href="catalyst.html">The SHiFT Catalyst</a></li>
+            <li><a href="revenue-lab.html">The Revenue Lab</a></li>
+            <li><a href="partnership.html">Your Growth Partner</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="blog.html" class="has-dropdown active">Insights</a>
+          <ul class="nav__dropdown">
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="case-studies.html">Client Stories</a></li>
+            <li><a href="your-next-mighty-shift.html">Your Next Mighty SHiFT</a></li>
+            <li><a href="blog.html">Mighty Shifts Archive</a></li>
+            <li><a href="quiz.html">Customer Experience Quiz</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a href="contact.html" class="btn btn-primary">Book a Discovery Call</a>
+      </div>
+      <div class="nav__toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <header class="article-header">
+    <div class="article-header__inner">
+      <a href="blog.html" class="article-back">&larr; Back to Insights</a>
+      <span class="caption">Cata&rsquo;s perspective &nbsp;|&nbsp; Experience Design</span>
+      <h1 style="margin-top: 16px; margin-bottom: 8px; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2;">&ldquo;Please tell her not to say that&rdquo;: what a CRM can&rsquo;t fix</h1>
+      <p style="font-size: 1.1rem; color: var(--color-text-mid); margin-top: 12px; margin-bottom: 0; font-weight: 500;">A new CRM can move your problems somewhere prettier. Here&rsquo;s what to map before you buy any new software, and a simple way to start with your team.</p>
+      <div class="article-meta">
+        <div class="article-meta__author">
+          <div class="article-meta__avatar"><span>CB</span></div>
+          <span class="article-meta__name">Cata Bonavia</span>
+        </div>
+        <span class="article-meta__detail">11 December 2026</span>
+        <span class="article-meta__detail">4 min read</span>
+        <span style="display:inline-block; padding: 4px 12px; border-radius: 100px; background: var(--color-primary); color: white; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em;">Experience Design</span>
+      </div>
+    </div>
+  </header>
+
+  <article class="article-body">
+    <div class="article-body__inner">
+
+      <p class="lead">&ldquo;Please tell her not to say that.&rdquo;</p>
+
+      <p>That was exactly what the CEO said to their exec right after I said we&rsquo;d probably need to look at changing CRM.</p>
+
+      <p>They had moved into that one maybe 12 months earlier, and I know it took them a lot of change management to do it.</p>
+
+      <p>Whilst it looked good and had some functionality that was helping them, it also had ABSOLUTELY no way of connecting it to anything else: no forms, no APIs, no nothing. It was a lovely piece of software that still required paper-based forms, and for those to be typed in manually.</p>
+
+      <p>I said something along the same lines on a <a href="https://www.youtube.com/watch?v=PbD10rgSIlI" target="_blank" rel="noopener" style="color: var(--color-primary); font-weight: 600;">podcast</a> recently, and to a potential client whose CRM development is almost done, but who had never even heard about customer experience design. Fingers crossed the developers got it right anyway! We&rsquo;ll see soon.</p>
+
+      <div class="article-pullquote">
+        <p>&ldquo;If we start with a CRM, you are just transferring problems from one point to a nicer technology, but it&rsquo;s not actually solving the ultimate problem.&rdquo;</p>
+      </div>
+
+      <h2>What moves in with your new CRM</h2>
+
+      <p>The CRM is not really the villain (except for the one my client is leaving in February), and it&rsquo;s a sensible purchase for a real pain, like information everywhere, nobody with the full picture and customers repeating their story three times.</p>
+
+      <p>The trouble is what moves in with it on day one: every workaround, every handover nobody owns and every &ldquo;we&rsquo;ve always done it this way&rdquo;, now with nicer buttons.</p>
+
+      <h2>The questions to ask before you buy</h2>
+
+      <p>Before anyone buys anything, I want to know:</p>
+
+      <ul>
+        <li>What do your customers need from the moment they start thinking about you all the way until they leave, and, even better, when they come back?</li>
+        <li>Where does the work actually get stuck, and who notices first?</li>
+        <li>Which handovers between teams live in someone&rsquo;s head?</li>
+        <li>What would your customers say is the hardest part, if anyone asked them?</li>
+        <li>Which workarounds already have their own workarounds?</li>
+      </ul>
+
+      <p>Map that first, and the technology gets to support the way you work, instead of your team patching the experience to suit the technology.</p>
+
+      <p>(I&rsquo;m software agnostic, so I have no favourite system to sell you and every reason to ask the annoying questions first.)</p>
+
+      <h2>Your starting point: sticky notes and brown paper</h2>
+
+      <p>If you&rsquo;re thinking of a new CRM (or any software, to be honest), here&rsquo;s your starting point. Get a set of sticky notes and a long piece of brown (or white) paper. On each sticky note, write every step a customer goes through, then do the same for every step your team takes to get your customers what they need.</p>
+
+      <p>Then see what you can stop, change or reduce, and even what is missing.</p>
+
+      <p>Once your sticky notes look like a great customer and employee experience, get some feedback, because you might have some blind spots (we all do when we are so immersed in our own business or processes).</p>
+
+      <p>Bonus points if you include each team in their section.</p>
+
+      <p>Then you might have the requirements to start looking for your new software or stack of tech.</p>
+
+      <p>If this sounds like too much, <a href="contact.html" style="color: var(--color-primary); font-weight: 600;">book a discovery call</a>, because I absolutely LOVE doing this work. I&rsquo;ll make it fun and useful, and you&rsquo;ll save a lot of money and hours on the wrong tech.</p>
+
+      <p>If you&rsquo;re ready to give it a go with your team, use <a href="customer-journey-map-template.html" style="color: var(--color-primary); font-weight: 600;">this template</a> to get you started (and send me an email later letting me know how it went: <a href="mailto:catalina@shiftwithpurpose.com.au" style="color: var(--color-primary); font-weight: 600;">catalina@shiftwithpurpose.com.au</a>).</p>
+
+      <hr class="article-divider" />
+      <p class="article-sign-off">Happy SHiFTing,</p>
+      <p class="article-author-sign">Cata</p>
+      <p style="font-size: 0.88rem; color: var(--color-text-mid); font-style: italic; margin-top: 0;">Catalina Bonavia is the founder of SHiFT with Purpose, a human-centred experience design consultancy working with purpose-led organisations across Australia.</p>
+
+      <div class="share-strip">
+        <span class="share-strip__label">Share this:</span>
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.shiftwithpurpose.com.au/blog-please-tell-her-not-to-say-that.html" target="_blank" rel="noopener" class="share-strip__link">Share on LinkedIn</a>
+        <a href="https://api.whatsapp.com/send?text=%E2%80%9CPlease%20tell%20her%20not%20to%20say%20that%E2%80%9D%3A%20what%20a%20CRM%20can%E2%80%99t%20fix%20https://www.shiftwithpurpose.com.au/blog-please-tell-her-not-to-say-that.html" target="_blank" rel="noopener" class="share-strip__link">Share on WhatsApp</a>
+        <a href="mailto:?subject=Worth reading: what a CRM can't fix&body=https://www.shiftwithpurpose.com.au/blog-please-tell-her-not-to-say-that.html" class="share-strip__link">Email to a colleague</a>
+      </div>
+
+    </div>
+  </article>
+
+  <section class="subscribe-banner">
+    <div class="subscribe-banner__inner">
+      <span class="caption" style="color: var(--color-sage);">Mighty SHiFTs</span>
+      <h2 class="subscribe-banner__heading">Get your next Mighty SHiFT</h2>
+      <p class="subscribe-banner__body">A little mischief for people who know there&rsquo;s got to be a better way of delivering great services. Fresh thinking, unexpected ideas and practical inspiration, every fortnight.</p>
+      <form class="subscribe-banner__form" action="https://assets.mailerlite.com/jsonp/1241699/forms/150541769976579600/subscribe" method="post" target="_blank">
+        <input type="email" name="fields[email]" placeholder="Your email address" class="subscribe-banner__input" required autocomplete="email" />
+        <input type="hidden" name="ml-submit" value="1">
+        <input type="hidden" name="anticsrf" value="true">
+        <button type="submit" class="btn btn-sage">Send me the next one</button>
+      </form>
+      <p class="subscribe-banner__microcopy">No generic advice. No consultant jargon. Unsubscribe any time.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding: 64px 0; background: var(--color-white);">
+    <div class="container">
+      <div class="quiz-banner">
+        <div>
+          <span class="caption" style="color: rgba(255,255,255,0.7);">Free diagnostic</span>
+          <h2 style="margin-top: 12px;">Find out where your experience is getting stuck.</h2>
+          <p style="margin-top: 12px; margin-bottom: 28px;">The Customer Experience Quiz looks at seven stages of your client experience and tells you which layer to strengthen first, before you buy anything new.</p>
+          <a href="quiz.html" class="btn btn-sage">Take the free quiz &rarr;</a>
+        </div>
+        <div class="quiz-badge">
+          <div class="badge-number">7</div>
+          <div class="badge-label">stages</div>
+          <div style="margin-top: 8px; font-size: 0.75rem; color: rgba(255,255,255,0.6);">Free &amp; personalised</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="service-cta">
+    <div class="service-cta__inner">
+      <span class="caption">Want this kind of thinking applied to your organisation?</span>
+      <h2 style="margin: 16px 0 32px; color: var(--color-navy);">Where to go from here</h2>
+      <div class="service-cta__grid">
+        <div class="service-cta__card">
+          <h3 style="color: var(--color-primary); margin-bottom: 12px;">SHiFT Catalyst</h3>
+          <p style="color: var(--color-text-mid); line-height: 1.7; margin-bottom: 24px;">A focused strategy session to map your client or employee experience, identify where it is quietly leaking trust and retention, and leave with a 90-day action plan built around what your team can actually deliver.</p>
+          <a href="catalyst.html" class="btn btn-primary">Learn about SHiFT Catalyst &rarr;</a>
+        </div>
+        <div class="service-cta__card service-cta__card--navy">
+          <h3 style="color: var(--color-sage); margin-bottom: 12px;">SHiFT Partnership</h3>
+          <p style="color: rgba(255,255,255,0.8); line-height: 1.7; margin-bottom: 24px;">For leaders who want sustained support to close the gap between their stated values and the experience people actually have. An ongoing fractional partnership for organisations ready to make the change compound.</p>
+          <a href="partnership.html" class="btn btn-sage">Learn about SHiFT Partnership &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-edm">
+        <div class="footer-edm__inner">
+          <div>
+            <p class="footer-edm__label">Mighty SHiFTs</p>
+            <h3 class="footer-edm__heading">Every week(ish) hundreds of leaders receive a note from me with one simple tool to transform what they do best into what people want, need and pay for.</h3>
+            <p class="footer-edm__body">Short, practical and written by me. Read it in two minutes, use it the same week.</p>
+          </div>
+          <div>
+            <div id="mlb2-24367037" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-24367037">
+              <div class="ml-form-embedWrapper embedForm" style="background:transparent;border:none;padding:0;width:100%;max-width:100%;">
+                <div class="ml-form-embedBody row-form" style="padding:0;">
+                  <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/1241699/forms/150541769976579600/subscribe" data-code="" method="post" target="_blank" style="margin:0;">
+                    <div class="footer-edm__form-row">
+                      <input aria-label="name" type="text" name="fields[name]" placeholder="First name" class="footer-edm__input" autocomplete="given-name" />
+                      <input aria-label="email" aria-required="true" type="email" name="fields[email]" placeholder="Email address" class="footer-edm__input" required autocomplete="email" />
+                    </div>
+                    <input type="hidden" name="ml-submit" value="1">
+                    <input type="hidden" name="anticsrf" value="true">
+                    <button type="submit" class="footer-edm__submit">Send me the Mighty SHiFTs</button>
+                    <button disabled="disabled" style="display:none;" type="button"><span class="sr-only">Loading...</span></button>
+                    <p class="footer-edm__microcopy">No generic advice. No consultant jargon. Unsubscribe any time.</p>
+                  </form>
+                </div>
+                <div class="ml-form-successBody row-success" style="display:none;padding:0;">
+                  <div style="padding: 24px 0;">
+                    <h4 style="color:var(--color-navy);margin-bottom:12px;">You&rsquo;re on the list.</h4>
+                    <p style="color:rgba(25,53,80,0.8);font-size:0.92rem;line-height:1.6;">You&rsquo;re officially on the list. We can&rsquo;t wait to start sharing <em>Mighty SHiFTS</em> with you each week. Happy shifting, Cata.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo"><img src="images/SHiFT%20With%20Purpose%20-%20logo%20for%20dark%20backgrounds.png" alt="SHiFT with Purpose" style="height:52px;" /></div>
+          <p class="footer__tagline">Purpose-led organisations shouldn&rsquo;t have to choose between impact and innovation.</p>
+          <div class="footer__social">
+            <a href="https://www.linkedin.com/in/catalina-bonavia/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a href="https://www.instagram.com/shiftwithpurpose/" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div class="footer__col"><h4>Services</h4><ul><li><a href="catalyst.html">SHiFT Catalyst</a></li><li><a href="partnership.html">SHiFT Partnership</a></li><li><a href="revenue-lab.html">Revenue Lab</a></li><li><a href="ai-amplifier.html">AI Impact Amplifier</a></li><li><a href="contact.html">Bespoke Workshops</a></li></ul></div>
+        <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">About Cata</a></li><li><a href="methodology.html">Methodology</a></li><li><a href="blog.html">Insights</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+        <div class="footer__col"><h4>Start here</h4><ul><li><a href="contact.html">Discovery Call</a></li><li><a href="quiz.html">Customer Experience Quiz</a></li><li><a href="your-next-mighty-shift.html">Your Next Mighty SHiFT</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 SHiFT with Purpose. ABN: 43 326 330 421. All rights reserved.</span>
+        <span>Melbourne, Australia &nbsp;|&nbsp; <a href="mailto:hello@shiftwithpurpose.com.au" style="color: rgba(255,255,255,0.4); text-decoration: underline;">hello@shiftwithpurpose.com.au</a> &nbsp;|&nbsp; <a href="#" id="swp-cookie-prefs" style="color: rgba(255,255,255,0.4); text-decoration: underline;">Cookie preferences</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      var toggle = document.querySelector('.nav__toggle');
+      var nav    = document.querySelector('.nav');
+      if (!toggle || !nav) return;
+      toggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        nav.classList.toggle('nav--open');
+        toggle.setAttribute('aria-label', nav.classList.contains('nav--open') ? 'Close menu' : 'Open menu');
+      });
+      document.addEventListener('click', function(e) {
+        if (!nav.contains(e.target)) nav.classList.remove('nav--open');
+      });
+      document.querySelectorAll('.nav__links a').forEach(function(link) {
+        link.addEventListener('click', function() { nav.classList.remove('nav--open'); });
+      });
+    })();
+  </script>
+  <!-- MailerLite webform handler -->
+  <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript"></script>
+  <script>
+    function ml_webform_success_24367037() {
+      var body = document.querySelector('#mlb2-24367037 .ml-form-embedBody');
+      var success = document.querySelector('#mlb2-24367037 .ml-form-successBody');
+      if (body) body.style.display = 'none';
+      if (success) success.style.display = 'block';
+    }
+  </script>
+
+  <div id="swp-cookie-banner" style="display:none; position:fixed; bottom:0; left:0; right:0; z-index:9999; background:var(--color-primary-dark); padding:20px 32px; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; box-shadow:0 -2px 24px rgba(0,0,0,0.25);">
+    <p style="color:rgba(255,255,255,0.85); font-size:0.9rem; line-height:1.65; margin:0; max-width:660px;">
+      We use cookies to understand how people find and use this site (Google Analytics). No advertising trackers. No data sold. <a href="privacy.html" style="color:var(--color-sage); text-decoration:underline; text-underline-offset:3px;">Privacy policy</a>
+    </p>
+    <div style="display:flex; gap:12px; flex-shrink:0;">
+      <button id="swp-cookie-decline" style="background:transparent; border:1px solid rgba(255,255,255,0.25); color:rgba(255,255,255,0.65); padding:10px 22px; border-radius:6px; cursor:pointer; font-size:0.88rem; font-family:inherit;">Decline</button>
+      <button id="swp-cookie-accept" style="background:var(--color-sage); border:none; color:var(--color-navy); padding:10px 22px; border-radius:6px; cursor:pointer; font-size:0.88rem; font-weight:700; font-family:inherit;">Accept</button>
+    </div>
+  </div>
+  <script>
+    (function() {
+      var KEY = 'swp_cookie_consent';
+      var banner = document.getElementById('swp-cookie-banner');
+      if (!localStorage.getItem(KEY) && banner) banner.style.display = 'flex';
+      var a = document.getElementById('swp-cookie-accept');
+      var d = document.getElementById('swp-cookie-decline');
+      var p = document.getElementById('swp-cookie-prefs');
+      if (a) a.addEventListener('click', function() {
+        localStorage.setItem(KEY, 'accepted');
+        if (banner) banner.style.display = 'none';
+        if (typeof swp_loadGA === 'function') swp_loadGA();
+      });
+      if (d) d.addEventListener('click', function() {
+        localStorage.setItem(KEY, 'declined');
+        if (banner) banner.style.display = 'none';
+      });
+      if (p) p.addEventListener('click', function(e) {
+        e.preventDefault();
+        localStorage.removeItem(KEY);
+        if (banner) banner.style.display = 'flex';
+      });
+    })();
+  </script>
+
+  <script src="acknowledgement.js"></script>
+</body>
+</html>
