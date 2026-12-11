@@ -59,9 +59,9 @@ window.STTCF = {
   },
   "intro": {
     "eyebrow": "Slipping Through the Cracks · The full audit",
-    "headlineNamed": "{name}, let's look at the whole picture before we talk",
-    "headline": "Let's look at the whole picture before we talk",
-    "body": "28 short statements across the seven stages of your experience, about 8 minutes. Your answers shape our conversation, so we can spend the call on what matters most to you instead of getting up to speed.",
+    "headlineNamed": "{name}, let's look at the whole picture",
+    "headline": "Let's look at the whole picture",
+    "body": "28 short statements across the seven stages of your experience, about 8 minutes. You'll see, stage by stage and layer by layer, where people are slipping through the cracks and where to start. If you book a free Deep Dive with me, your answers will shape our conversation, so we can spend the time on what matters most to you.",
     "button": "Start the full audit",
     "meta": "7 short screens. Answer for where you are right now, not where you want to be."
   },
@@ -284,8 +284,8 @@ window.STTCF = {
     }
   ],
   "finish": {
-    "headline": "Anything else I should know before our call?",
-    "hint": "Optional. Context, a recent change, a question you'd like answered. Anything that makes our time more useful.",
+    "headline": "Anything else you'd like me to know?",
+    "hint": "Optional. Context, a recent change, a question you'd like answered. If we end up talking, it helps me make our time more useful.",
     "emailLabel": "Where should I send your full results?",
     "sendingTo": "We'll send your full results to",
     "notYou": "Not you?",
@@ -297,11 +297,11 @@ window.STTCF = {
     "effortLine": "The practices that run on your people are working, but only because someone remembers. That's where experiences start to leak loyalty, when people get busy, have a bad week or move on. Those practices are what we'll focus on together.",
     "stagesHeading": "Stage by stage",
     "layersHeading": "Layer by layer",
-    "thinkLabel": "Before our call, think about",
+    "thinkLabel": "Something to think about",
     "cta": {
       "eyebrow": "Your free CX Quiz Deep Dive",
-      "headline": "I'll have these results in front of me when we talk",
-      "body": "If you haven't booked your free 30-minute Deep Dive yet, now's a great time. We'll look at what these results mean for your organisation and agree where to start, and you'll leave with a clear next step whether or not we ever work together.",
+      "headline": "Want to talk these results through?",
+      "body": "Book a free 30-minute Deep Dive and I'll have these results in front of me when we talk. We'll look at what they mean for your organisation and agree where to start, and you'll leave with a clear next step whether or not we ever work together.",
       "button": "Book your Deep Dive",
       "leave": "A note from Cata: from mid-January I'll be cuddling a new baby, so Deep Dives will be available again from March, and I'll be fully back at work from the start of May."
     },
