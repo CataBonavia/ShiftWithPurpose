@@ -10,7 +10,7 @@
 
 window.STTCF = {
   "settings": {
-    "bookingUrl": "contact.html",
+    "bookingUrl": "deep-dive.html",
     "mailerlite": {
       "accountId": "1241699",
       "formId": "206528828964603672"
@@ -61,7 +61,7 @@ window.STTCF = {
     "eyebrow": "Slipping Through the Cracks · The full audit",
     "headlineNamed": "{name}, let's look at the whole picture before we talk",
     "headline": "Let's look at the whole picture before we talk",
-    "body": "28 short statements across the seven stages of your experience, about 8 minutes. Your answers shape our conversation, so we spend the call on what matters most to you, not on getting up to speed.",
+    "body": "28 short statements across the seven stages of your experience, about 8 minutes. Your answers shape our conversation, so we can spend the call on what matters most to you instead of getting up to speed.",
     "button": "Start the full audit",
     "meta": "7 short screens. Answer for where you are right now, not where you want to be."
   },
@@ -96,10 +96,10 @@ window.STTCF = {
         }
       ],
       "bandText": {
-        "foundation": "Your [term] are finding you by accident rather than by design. The language you use to describe yourself may not match what they are searching for.",
-        "emerging": "You are showing up in some of the right places, but not consistently. [term] who find you may still be unsure whether you are the right fit.",
-        "developing": "You are findable and recognisable to the people looking for what you offer. The opportunity is in being even more present in the moments before they know they need you.",
-        "compounding": "You show up in the language of the problem, not just the solution. [term] find you at exactly the right moment and already feel understood before they make contact."
+        "foundation": "Right now, [term] are finding you more by luck than by design. The words you use to describe your work may not match what people search for or say when they're looking for help, so the people who need you most might never get to you.",
+        "emerging": "You're showing up in some of the right places, and offering some help before people commit, but not consistently, so some [term] find you while others who need you end up somewhere else first.",
+        "developing": "People looking for what you offer can find and recognise you, and you meet them with useful help. Designing for how people actually feel when they first go looking, and giving them something distinctive to remember you by, would bring you more of the right [term] with less effort.",
+        "compounding": "You speak to the problem in your [possessive] own language, so they find you at the right moment and already feel understood before they get in touch. That's a big advantage, because your first impression is doing the work for you."
       }
     },
     {
@@ -126,10 +126,10 @@ window.STTCF = {
         }
       ],
       "bandText": {
-        "foundation": "The research stage is largely undesigned. [term] are building their picture of what is possible without much help from you.",
-        "emerging": "You are present in some of the spaces where [term] look for answers, but gaps remain. Some will find you; others will find a competitor first.",
-        "developing": "You make it reasonably easy to understand what you do and whether you are right for someone. There is room to be more present in the conversations happening before they contact you.",
-        "compounding": "Someone researching their options will find something about you that makes them stop and take note. You are present where it matters and you reduce uncertainty before they even reach out."
+        "foundation": "People researching their options are building their picture of what's possible without much help from you, so it's easy for them to misunderstand what you do or move on to someone clearer.",
+        "emerging": "You're present in some of the places where [term] look for answers, but there are gaps, so some will find you and others will find a competitor first.",
+        "developing": "It's reasonably easy to understand what you do and whether you're the right fit. Being more present in the conversations people have before they contact you would mean they arrive better informed and readier to say yes.",
+        "compounding": "Someone researching their options finds something about you that makes them stop and take note. You're present where it matters and you take the guesswork out before they even reach out, which means warmer enquiries and shorter conversations."
       }
     },
     {
@@ -156,10 +156,10 @@ window.STTCF = {
         }
       ],
       "bandText": {
-        "foundation": "The decision stage is creating anxiety rather than resolving it. People may be hesitating or going quiet after initial contact.",
-        "emerging": "You have some ways of supporting the decision, but they are inconsistent. Some [term] commit with confidence; others need more reassurance than you currently provide.",
-        "developing": "You guide the decision well for most [term]. The opportunity is in the moments where anxiety peaks; making it even easier to say yes, or to feel confident saying not yet.",
-        "compounding": "Your decision stage is designed to reduce anxiety and guide [term] toward the right choice; for them, not just for you. This builds trust before the relationship even starts."
+        "foundation": "The decision stage is adding to people's worries instead of easing them, so they may be hesitating, going silent after the first contact or choosing an option that feels safer.",
+        "emerging": "You support people's decisions in some ways, but not consistently. Some [term] commit with confidence, while others need more reassurance than you're giving them right now, and some of those won't go ahead.",
+        "developing": "You guide the decision well for most [term]. Looking closely at the moments when worry peaks would make it even easier to say yes, or to feel good about saying not yet and coming back later.",
+        "compounding": "Your decision stage is designed to ease worries and help [term] make the right choice for them, which builds trust before the relationship even starts and brings you people who are a good fit."
       }
     },
     {
@@ -186,10 +186,10 @@ window.STTCF = {
         }
       ],
       "bandText": {
-        "foundation": "The joining experience is not yet designed. What happens after someone says yes is largely unintentional and may not be matching the confidence they had when they committed.",
-        "emerging": "There are parts of your joining experience that work well, but the overall picture is inconsistent. Some [term] land confidently; others feel the gap between the promise and the reality.",
-        "developing": "Most [term] join with confidence and have a clear enough picture of what comes next. The opportunity is in the details; the moments that confirm they made the right call.",
-        "compounding": "Your joining experience reinforces the decision your [term] made. They feel welcomed, clear, and confident. The first 30-45 days are as well-designed as everything that preceded them."
+        "foundation": "What happens after someone says yes hasn't been designed yet, so the first weeks may not live up to the confidence they had when they committed. That gap is where many people start having second thoughts.",
+        "emerging": "Parts of your welcome work well, but the overall picture is inconsistent. Some [term] settle in confidently, while others feel the gap between what they were promised and what they're getting.",
+        "developing": "Most [term] join with confidence and know what's coming next. Designing the small details, the moments that confirm they made the right call, would turn a good start into one they tell others about.",
+        "compounding": "Your welcome confirms the decision your [term] made: they feel looked after, clear and confident, and their first 30 to 45 days are as well designed as everything before them. People who start this well are much more likely to stay."
       }
     },
     {
@@ -216,10 +216,10 @@ window.STTCF = {
         }
       ],
       "bandText": {
-        "foundation": "The ongoing relationship is running on autopilot. Touchpoints exist because they always have, not because they are adding value.",
-        "emerging": "There are moments in the ongoing relationship that work well and that [singular] value. But they are not consistent, and the experience depends too much on which team member is paying attention.",
-        "developing": "The relationship is well-supported in most areas. [term] feel the care and the consistency. The opportunity is in the long middle; the stretches between milestones where momentum can quietly stall.",
-        "compounding": "Every touchpoint in the ongoing relationship has a clear purpose. [term] feel the difference between working with you and working with anyone else; and they can say why."
+        "foundation": "The ongoing relationship is running on autopilot. Touchpoints happen because they always have, and many of them aren't adding value any more, which makes it easy for [term] to drift away without saying anything.",
+        "emerging": "There are moments in the ongoing relationship that work well and that [term] value. They're not consistent yet, though, and the experience depends too much on which team member happens to be paying attention.",
+        "developing": "The relationship is well supported in most areas, and [term] feel the care and consistency. The long stretches between milestones are where momentum can stall, so that's where a little more design will keep people engaged.",
+        "compounding": "Every touchpoint in the ongoing relationship has a clear purpose. [term] feel the difference between working with you and working with anyone else, and they can tell you why, which makes them far more likely to stay."
       }
     },
     {
@@ -246,10 +246,10 @@ window.STTCF = {
         }
       ],
       "bandText": {
-        "foundation": "The experience is not yet designed to grow with your [term]. Most of the energy goes into delivery rather than deepening the relationship over time.",
-        "emerging": "Some [term] stay and deepen; others plateau or drift. The difference is more about them than about what you are doing; and that is the opportunity.",
-        "developing": "You support growth in the relationship well for most [term]. The opportunity is in making the evolution of the relationship more visible; helping [term] see how far they have come and where they could go next.",
-        "compounding": "Your experience is designed to deepen over time. [term] do not just stay; they grow, refer, and advocate. The relationship compounds because you have designed it to."
+        "foundation": "Your experience isn't yet designed to grow with your [term]. Most of the energy goes into delivering the service, so people who've outgrown what you offer may leave rather than grow with you.",
+        "emerging": "Some [term] stay and go deeper, while others plateau or drift. Right now that difference has more to do with them than with what you're doing, which means there's room to design for it.",
+        "developing": "You support growth well for most [term]. Helping them see how far they've come and where they could go next would give them good reasons to keep going with you for years.",
+        "compounding": "Your experience is designed to deepen over time: [term] stay, grow, refer others and speak up for you. The relationship keeps getting more valuable because you designed it to."
       }
     },
     {
@@ -276,10 +276,10 @@ window.STTCF = {
         }
       ],
       "bandText": {
-        "foundation": "The exit is not designed. Relationships end or pause without intention, which means you have little control over the story [term] tell about you afterward.",
-        "emerging": "You have some closing practices, but they are inconsistent. Some [term] leave well; others simply stop hearing from you.",
-        "developing": "Most [term] leave or pause with a reasonable sense of closure. The opportunity is in making the ending as intentional as the welcome; so the story they tell is the one you would want them to tell.",
-        "compounding": "You design the goodbye as carefully as the welcome. [term] who finish or pause their relationship with you leave with clarity, confidence, and something specific to say about how it was handled."
+        "foundation": "Endings and pauses happen without much intention, which means you have little say in the story [term] tell about you afterwards, or whether they ever come back.",
+        "emerging": "You have some ways of closing relationships well, but they're inconsistent. Some [term] leave feeling looked after, while others simply stop hearing from you.",
+        "developing": "Most [term] leave or pause with a reasonable sense of closure. Making the ending as intentional as the welcome means the story they tell is the one you'd want them to tell, and the door stays open.",
+        "compounding": "You design the goodbye as carefully as the welcome. [term] who finish or pause leave with clarity, confidence and something specific to say about how it was handled, which makes referrals and returns far more likely."
       }
     }
   ],
@@ -294,15 +294,16 @@ window.STTCF = {
   "results": {
     "eyebrow": "Your full audit",
     "effortIntro": "Across all 28 practices:",
-    "effortLine": "The practices that run on your people are working, but only because someone remembers. That's the gap between instinct and infrastructure, and it's what we'll focus on together.",
+    "effortLine": "The practices that run on your people are working, but only because someone remembers. That's where experiences start to leak loyalty, when people get busy, have a bad week or move on. Those practices are what we'll focus on together.",
     "stagesHeading": "Stage by stage",
     "layersHeading": "Layer by layer",
     "thinkLabel": "Before our call, think about",
     "cta": {
-      "eyebrow": "Your CX Quiz Deep Dive",
+      "eyebrow": "Your free CX Quiz Deep Dive",
       "headline": "I'll have these results in front of me when we talk",
-      "body": "If you haven't booked your 30-minute Deep Dive yet, now's a great time. We'll look at what these results mean for your organisation and where the real opportunity is. No proposal. No pitch.",
-      "button": "Book your Deep Dive"
+      "body": "If you haven't booked your free 30-minute Deep Dive yet, now's a great time. We'll look at what these results mean for your organisation and agree where to start, and you'll leave with a clear next step whether or not we ever work together.",
+      "button": "Book your Deep Dive",
+      "leave": "A note from Cata: from mid-January I'll be cuddling a new baby, so Deep Dives will be available again from March, and I'll be fully back at work from the start of May."
     },
     "saveNote": "Bookmark this page to come back to your results. We've also emailed you the link."
   },
@@ -372,128 +373,128 @@ window.STTCF = {
   "layerCopy": {
     "bb": {
       "foundation": {
-        "text": "Your team is working hard to deliver for your [term], but the infrastructure underneath that effort has not been designed yet. Right now, the experience depends on individuals filling gaps rather than systems making it easy. [term] may feel the care, but they are also feeling the friction.",
-        "question": "What actually happens between your first contact with a new [term] and day 30; not what is supposed to happen, but what does? Map it out and find the worst friction point."
+        "text": "Your team works hard for your [term], but the systems underneath that effort haven't been designed yet, so the experience depends on people filling gaps. [term] may feel the care, and they also feel the friction, and that friction costs your team time every week.",
+        "question": "Map what actually happens, day to day, between first contact with a new [singular] and day 30, and find the worst friction point."
       },
       "emerging": {
-        "text": "You have the building blocks in place and your [term] can feel that you are trying to make things easy. But the experience is inconsistent; some touchpoints are smooth, others create more work than they should, for you and for them. The basics are there; they just have not been joined up yet.",
-        "question": "Look at the systems you are currently using and analyse which ones are helping, which ones are adding work, and where you need to connect them or replace them."
+        "text": "You have the building blocks in place and your [term] can tell you're trying to make things easy. Some touchpoints are smooth and others create more work than they should, for you and for them, because the pieces haven't been joined up.",
+        "question": "Look at the systems you use today and sort them into the ones that help, the ones that add work, and the ones you need to connect or replace."
       },
       "developing": {
-        "text": "Your operational foundations are solid. [term] move through your experience without unnecessary friction, and your team has clear enough systems to deliver consistently. Where the opportunity lives is in making what already works even more seamless; removing the last points of repetition or confusion that [singular] probably do not mention but do notice.",
-        "question": "Ask three recent [term] what felt unnecessarily complicated about working with you. The things they mention but did not raise as complaints are your next design brief."
+        "text": "Your foundations are solid: [term] move through your experience without much friction, and your team has clear enough systems to deliver consistently. Removing the last bits of repetition or confusion, the ones people notice but rarely mention, frees up time and makes you easier to recommend.",
+        "question": "Ask three recent [term] what felt unnecessarily complicated about working with you. What they mention, even if they never complained, is your next design brief."
       },
       "compounding": {
-        "text": "Your basics are genuinely brilliant. [term] move through your experience without friction, your team can deliver consistently without depending on heroics, and the infrastructure underneath the relationship is as well-designed as the relationship itself. This is rare, and it is the foundation that makes everything else possible.",
-        "question": "Document what makes your basics this good; who built it, why they made those choices; so it does not live only in the heads of the people who designed it."
+        "text": "Your basics are excellent. [term] move through your experience without friction, your team delivers consistently without relying on heroics, and the systems underneath are as well designed as the relationships. That's rare, and it's what makes everything else possible.",
+        "question": "Document what makes your basics this good, who built them and why they made those choices, so it doesn't live only in a few people's heads."
       }
     },
     "id": {
       "foundation": {
-        "text": "Your experience has evolved organically; built around what was needed at the time, shaped by what worked for your team, and held together by the people who care enough to fill the gaps. That is not a criticism; most organisations start here. But right now, the direction of the experience is implicit, and that makes it very difficult to change, grow or scale.",
-        "question": "If you asked your team what do we want [term] to feel at every stage of working with us; would you get the same answer from everyone? That conversation is your starting point."
+        "text": "Your experience has grown organically, built around what was needed at the time and held together by people who care enough to fill the gaps. Because the direction isn't written down or shared, it's hard to change, grow or hand over without things slipping.",
+        "question": "Ask your team what you want [term] to feel at each stage of working with you. If you get different answers, that conversation is your starting point."
       },
       "emerging": {
-        "text": "You have started making deliberate choices about how your experience works; there are moments where the intention is clear and the [term] feel it. But those moments are not consistent yet, and the balance between human connection and process has not been worked out across the whole experience. What is intentional in some areas is still accidental in others.",
-        "question": "What do you want your [term] to feel and think throughout your end-to-end experience? Write it down in one sentence. Then check your last three touchpoints against it."
+        "text": "You've started making deliberate choices about how your experience works, and in places [term] can feel it. Those choices aren't consistent yet, so what feels intentional in some areas still feels accidental in others.",
+        "question": "Write down, in one sentence, what you want [term] to feel and think across their whole experience with you. Then check your last three touchpoints against it."
       },
       "developing": {
-        "text": "You have designed your experience with genuine thought. There is a clear intention behind how you work, and most of your [term] experience the benefit of that; things feel considered rather than accidental. The opportunity is in the edges: the stages where the intention has not quite made it into the actual touchpoints, or where the design does not yet account for [term] who are stretched, overwhelmed, or having a hard week.",
-        "question": "Pick the stage of your experience where intention runs out; where things become habitual rather than designed. What would it look like to bring the same care you have at your best moments to that stage?"
+        "text": "You've designed your experience with care and thought, and most [term] feel the difference. The gaps are at the edges: the stages where the intention hasn't reached the actual touchpoints, and the [term] who are stretched, overwhelmed or having a hard week.",
+        "question": "Pick the stage where things become habit rather than design. What would it look like to bring the care you give at your best moments to that stage?"
       },
       "compounding": {
-        "text": "Your experience is genuinely designed; not only documented, but deliberately shaped. [term] feel the intention behind every touchpoint, and your team knows how to make decisions that are consistent with it, even in situations that were not anticipated. The balance between human connection and process is working, and it does not depend on any one person to hold it together.",
-        "question": "As your organisation grows or changes, how will you keep the experience intentional without it becoming rigid? A regular review rhythm is what protects what you have built."
+        "text": "Your experience is deliberately shaped, and your team knows how to make decisions that fit it, even in situations nobody planned for. The balance between people and process works without depending on any one person, which makes it easier to grow without losing what makes you good.",
+        "question": "As you grow or change, how will you keep the experience intentional without it becoming rigid? A regular review rhythm is what protects what you've built."
       }
     },
     "ec": {
       "foundation": {
-        "text": "Right now, [singular] confidence depends largely on how proactive your team is; the [term] who feel secure are the ones getting regular attention, and the ones who are quieter may be drifting without anyone noticing. Confidence is not yet built into the experience itself; it lives in the people delivering it.",
-        "question": "What is the earliest signal that a [singular] is losing confidence in working with you? Name it specifically. Then ask: would you know it was happening if they did not tell you?"
+        "text": "Right now, [singular] confidence depends on how proactive your team is. The [term] who feel secure are the ones getting regular attention, and the less vocal ones may be drifting without anyone noticing, which is often how people leave without warning.",
+        "question": "What's the earliest sign that a [singular] is losing confidence in working with you? Name it, then ask yourself whether you'd know it was happening if they didn't tell you."
       },
       "emerging": {
-        "text": "You have created some touchpoints that genuinely build confidence; moments where [term] feel reassured, seen, or clear about what happens next. But those moments are not consistent across all [term] or all circumstances. [term] who are vocal and engaged tend to get what they need; quieter ones might not be getting the same experience.",
-        "question": "What are the [term] who get the best results experiencing or accessing? Is the difference in what you provide them with, or in who they are? Sometimes the problem is also in who you are attracting."
+        "text": "Some of your touchpoints build confidence, the moments where [term] feel reassured, seen or clear about what happens next. They don't reach everyone, though, so vocal [term] tend to get what they need while others may miss out.",
+        "question": "What are the [term] who get the best results experiencing that others aren't? Is the difference in what you give them, or in who they are? Sometimes it's also about who you're attracting."
       },
       "developing": {
-        "text": "Confidence is generally well-supported in your experience. [term] move through the relationship without significant doubt or uncertainty, and when challenges arise, there are usually mechanisms in place to catch them before they become problems. The opportunity is in systematising what currently depends on attentiveness; making sure a [singular] can lose confidence and be noticed, regardless of who is looking after them that week.",
-        "question": "If your most attentive team member was away for a month, which [term] would start to drift? That is your confidence gap. What would need to be designed in so it did not depend on that person?"
+        "text": "Confidence is well supported in your experience, and when challenges come up there's usually something in place to catch them early. Designing in what still depends on someone paying attention means no [singular] slips through, whoever is looking after them that week.",
+        "question": "If your most attentive team member was away for a month, which [term] would start to drift? What would need to be designed in so it didn't depend on that person?"
       },
       "compounding": {
-        "text": "Confidence in your experience is not something [term] have to maintain; it is built into how you work. [term] do not worry about whether they will be looked after because they have seen enough evidence that they will be. The systems for noticing disengagement, adapting to different needs, and supporting [term] through hard moments are designed in, not dependent on memory or proximity.",
-        "question": "Where in the experience are [term] still carrying confidence on their own; moments where doubt could creep in without you noticing? That is the edge worth designing for next."
+        "text": "Confidence is built into how you work. [term] don't worry about being looked after because they've seen enough to know they will be, and the ways you notice disengagement and support people through hard moments don't rely on memory or proximity.",
+        "question": "Where are [term] still carrying their confidence on their own, in moments where doubt could creep in without you noticing? That's the edge worth designing for next."
       }
     },
     "pr": {
       "foundation": {
-        "text": "Your experience does not adapt to your [possessive] needs, context, capacity, or stage in the relationship. That consistency can feel safe and fair; but it can also mean [term] feel like they are going through a checklist rather than being fully understood. Right now, personalisation happens when someone on your team takes the initiative, not because the experience is designed to adapt.",
-        "question": "What do you know about each [singular] after their first interaction with you that you are not actually using? Pick one thing and build one response to it."
+        "text": "Your experience treats everyone much the same, whatever their needs, situation or stage. That can feel fair, and it can also leave [term] feeling like they're working through a checklist. Right now, personalisation happens only when someone on your team takes the initiative.",
+        "question": "What do you learn about each [singular] in their first interaction with you that you're not using yet? Pick one thing and build one response to it."
       },
       "emerging": {
-        "text": "You are starting to adapt to your [term] in meaningful ways; there are moments where they feel seen and responded to as individuals, not just as accounts. But the personalisation is patchy; it tends to happen in the early stages of the relationship and taper off over time, or it relies on whoever manages that [singular] remembering what they know.",
-        "question": "Look at your [term] who have been with you the longest. Is the experience you are delivering to them still relevant to where they are now; or is it still calibrated to who they were when they joined?"
+        "text": "You're starting to adapt to your [term] in meaningful ways, and there are moments where they feel seen as individuals. The personalisation is patchy, though: it tends to fade after the early stages, or it depends on whoever looks after that [singular] remembering what they know.",
+        "question": "Look at the [term] who've been with you longest. Is what you deliver still relevant to where they are now, or to who they were when they joined?"
       },
       "developing": {
-        "text": "You personalise your experience in ways that [singular] notice and value. You adapt based on what you know about them, and there are genuine moments where a [singular] feels that the experience was made for them, not just delivered to them. The opportunity is in the middle and later stages of the relationship, where personalisation often gives way to routine; the initial effort has not been maintained as the [singular] has evolved.",
-        "question": "What are the moments that matter in the long middle part of your experience; the ones that can make or break it? How can you make those feel seamless and easier to stay than to leave?"
+        "text": "You personalise your experience in ways [term] notice and value, and many feel the experience was made for them. In the middle and later stages, personalisation can give way to routine, and that's where people who've changed start to feel you haven't kept up.",
+        "question": "What are the moments in the long middle of your experience that can make or break it? How could you make them feel so seamless that staying is easier than leaving?"
       },
       "compounding": {
-        "text": "Personalisation is woven through your entire experience. You adapt based on behaviour, not just information; you review what you know and update it; and your [term] feel the difference; they describe working with you in specific terms, not general ones. This is the layer that turns good service into a relationship [term] do not want to leave.",
-        "question": "Can your [term] see how much you adapt to them specifically? Sometimes the personalisation is real but invisible. Making it visible; without it feeling self-congratulatory; is the next layer of trust."
+        "text": "Personalisation runs through your whole experience. You adapt to how people behave as well as what they tell you, you keep what you know up to date, and your [term] describe working with you in specific terms. This is what turns good service into a relationship people don't want to leave.",
+        "question": "Can your [term] see how much you adapt to them? Sometimes the personalisation is there but invisible, and making it visible, without it feeling like showing off, builds the next layer of trust."
       }
     },
     "cm": {
       "foundation": {
-        "text": "Right now, [term] may be experiencing real value in working with you; but they are not necessarily seeing it. Progress feels invisible; there are not clear milestones marking how far they have come or what has been achieved. Without visible movement, even great work can feel uncertain, and [term] can disengage without being able to articulate why.",
-        "question": "What would a [singular] say if you asked them what has changed since you started working with us? If they would struggle to answer, progress is invisible. What is the one win you could make visible this week?"
+        "text": "Right now, [term] may be getting real value from working with you, but they're not necessarily seeing it. Without clear milestones marking how far they've come, even great work can feel uncertain, and [term] can drift away without being able to say why.",
+        "question": "What would a [singular] say if you asked what has changed since they started working with you? If they'd struggle to answer, progress is invisible. What's one win you could make visible this week?"
       },
       "emerging": {
-        "text": "There are moments where [term] can see their progress and feel the forward movement in the relationship. But those moments are inconsistent; some [term] see results clearly, others are less sure of what has changed. The experience does not yet reliably help [term] mark and feel the value of what is happening.",
-        "question": "Pick one [singular] who is mid-relationship with you right now and send them a note that names specifically how far they have come. See how they respond. That response tells you how visible progress currently feels."
+        "text": "There are moments where [term] can see their progress and feel things moving forward. Those moments aren't consistent yet, so some [term] see results clearly while others are less sure what has changed.",
+        "question": "Pick one [singular] who's midway through working with you and send them a note that names how far they've come. Their response will tell you how visible progress feels right now."
       },
       "developing": {
-        "text": "[term] generally experience clear progress and can see the results of working with you. You know roughly how long it takes for them to reach meaningful value, and the experience is designed to move them forward rather than let them stall. The opportunity is in sharpening the visibility of that movement; making the milestones even more explicit, so [term] feel the momentum as well as see the outcomes.",
-        "question": "What happens between milestones; in the long stretches where [term] are doing the work but not yet at a visible outcome? That is where momentum most often stalls. What one touchpoint could acknowledge progress-in-progress?"
+        "text": "[term] generally see clear progress, you know roughly how long it takes them to reach meaningful value, and the experience keeps them moving. Making milestones even more visible means [term] feel the momentum as well as see the outcomes, which keeps them engaged through the slower stretches.",
+        "question": "What happens between milestones, in the long stretches where [term] are doing the work but haven't reached a visible outcome yet? What one touchpoint could celebrate progress along the way?"
       },
       "compounding": {
-        "text": "Movement is one of the defining features of your experience. [term] do not just experience results; they see them, feel them, and can articulate them. Early wins are designed in, milestones are visible, and the experience makes it easier to move forward than to stall. [term] who reach meaningful value quickly are your most engaged, most loyal, and most likely to refer.",
-        "question": "In your longer relationships, how do you keep progress feeling visible and meaningful when the results are slower or harder to see? The organisations that retain people long-term have an answer to this."
+        "text": "Progress is one of the defining features of your experience. [term] see their results, feel them and can describe them, because early wins and milestones are designed in. The people who reach meaningful value quickly are your most engaged, most loyal and most likely to refer others.",
+        "question": "In longer relationships, how do you keep progress feeling visible when results are slower or harder to see? The organisations that keep people for the long term have an answer to this."
       }
     },
     "ci": {
       "foundation": {
-        "text": "The impact you are having on your [term] probably does not end when the formal engagement does; but right now, you are not tracking it and you are not designing for it. The relationship exists within the boundaries of the service, and what happens beyond those boundaries is not yet part of your experience design.",
-        "question": "What do your best long-term [term] have in common; not who they are, but what you did differently for them? That pattern is the beginning of designing for impact that compounds."
+        "text": "The difference you make for your [term] probably keeps going after your formal work together ends, but right now you're not tracking it or designing for it. That means you're missing the renewals, referrals and stories that long-term value could bring you.",
+        "question": "What do your best long-term [term] have in common? Look at what you did differently for them. That pattern is where designing for long-term impact starts."
       },
       "emerging": {
-        "text": "You are starting to think beyond the immediate transaction; there are [term] who have stayed, deepened, and referred, and you can see that what you are doing is having a longer-term effect. But you are not yet measuring it or designing for it consistently. The compounding that is happening is real; it just is not intentional yet.",
-        "question": "Choose one measure of long-term impact and start tracking it; even informally. You cannot design for what you are not measuring. Three months of data will show you what is compounding and what is quietly leaking."
+        "text": "You're starting to think beyond the immediate service: some [term] have stayed, gone deeper and referred others. You're not measuring or designing for it consistently yet, so the growth you're seeing depends on luck as much as on design.",
+        "question": "Choose one measure of long-term impact and start tracking it, even informally. Three months of data will show you what's growing and what's slipping away."
       },
       "developing": {
-        "text": "Your experience creates real long-term value and you can see evidence of it; [term] stay, refer, and go deeper over time. You track engagement beyond the first milestone and you understand what is driving retention. The opportunity is in making the long-term impact more visible to [term] themselves; helping them see how working with you is contributing to their bigger goals, not just their immediate needs.",
-        "question": "At your next key milestone moment with a [singular]; a renewal, a review, a check-in; explicitly connect what you have done together to where they are going. Help them articulate the value in their own words."
+        "text": "Your experience creates long-term value and you can see the evidence: [term] stay, refer and go deeper over time. Helping [term] see how working with you contributes to their bigger goals makes that value visible to them too, and gives them reasons to keep going with you.",
+        "question": "At your next renewal, review or check-in with a [singular], connect what you've done together to where they're heading, and help them put the value into their own words."
       },
       "compounding": {
-        "text": "Your experience does not just deliver value; it compounds it. [term] who work with you over time do not just stay; they deepen, refer, and advocate. You track what matters beyond the first milestone, you help [term] connect your work to their long-term goals, and the relationship reinforces itself. This is the rarest thing in experience design: an architecture that gets better the longer it runs.",
-        "question": "Can a [singular] who has worked with you for two years tell a compelling story about what has changed? If they can, you have an advocacy engine. If they struggle, there is a design opportunity."
+        "text": "Your experience keeps adding value over time. [term] who work with you stay, go deeper, refer others and speak up for you, and the relationship reinforces itself. Few organisations get here, and it makes growth easier year after year.",
+        "question": "Could a [singular] who's worked with you for two years tell a compelling story about what has changed? If they can, you have people ready to advocate for you. If they struggle, that's your next design project."
       }
     },
     "sm": {
       "foundation": {
-        "text": "If you removed your name from your experience, a [singular] moving through it probably could not tell it was yours. Not because the experience is bad; but because it has not yet been designed to express who you are. The touches that make you distinctive exist in your relationships, not in the experience itself.",
-        "question": "Ask three of your best [term] one question: when you have recommended us to someone, what do you usually say? Their answer is your signature; and it is waiting to be designed into the experience deliberately."
+        "text": "If you took your name off your experience, a [singular] going through it probably couldn't tell it was yours. What makes you distinctive lives in your relationships and hasn't been designed into the experience yet, so it's easy for [term] to compare you on price or convenience alone.",
+        "question": "Ask three of your best [term] what they usually say when they recommend you. Their answer is your signature, waiting to be designed into the experience deliberately."
       },
       "emerging": {
-        "text": "There are moments in your experience that feel distinctly yours; a specific touchpoint, a way of communicating, something [term] remember and mention. But those moments are inconsistent; they happen in some interactions and not others, and they have not been deliberately placed throughout the experience. Your distinctiveness is visible; it just is not reliable yet.",
-        "question": "The moment [term] mention most specifically when describing you; is it designed, or does it happen by accident? If it is accidental, make it deliberate. One intentional signature moment changes how the whole relationship feels."
+        "text": "There are moments in your experience that feel distinctly yours, like a particular touchpoint or way of communicating that [term] remember and mention. They happen in some interactions and not others, because they haven't been placed deliberately throughout the experience.",
+        "question": "Is the moment [term] mention most when they describe you designed, or does it happen by accident? If it's accidental, make it deliberate, because one intentional signature moment changes how the whole relationship feels."
       },
       "developing": {
-        "text": "Your experience has a genuine signature; [term] who work with you notice something specific that they would not find elsewhere. Your values show up in the experience in ways that feel authentic, not performed. The opportunity is in extending that distinctiveness into the stages where it is currently thinner; particularly the later stages of the relationship, where routines can quietly replace intentionality.",
-        "question": "Where in your experience does your distinctiveness go quiet; the stages where routine has replaced intention? That is usually where loyalty is most at risk. What would it take to bring your signature into those moments?"
+        "text": "Your experience has a clear signature: [term] notice something specific they wouldn't find elsewhere, and your values show up in ways that feel authentic. In the later stages, routine can take over, and that's usually where loyalty is most at risk.",
+        "question": "Where in your experience does your personal touch fade and routine take over? What would it take to bring your signature into those moments?"
       },
       "compounding": {
-        "text": "Your signature is unmistakable. [term] who have worked with you describe specific things; not that you were helpful or professional, but moments, details, ways of working that they have not experienced anywhere else. Your values are expressed in the experience in ways that competitors could not replicate even if they tried, because they are not just features; they are the product of who you are and how you think. This is your most durable competitive advantage.",
-        "question": "Is what makes you unmistakably yours visible before someone commits to working with you? If your signature only shows up after they have joined, you are leaving conversion on the table."
+        "text": "Your signature is unmistakable. [term] describe specific moments, details and ways of working they haven't found anywhere else, and your values show up in ways competitors couldn't copy because they come from who you are. This is your most lasting advantage.",
+        "question": "Is what makes you unmistakably yours visible before someone commits to working with you? If your signature only shows up after they've joined, you're missing people who would have chosen you."
       }
     }
   }

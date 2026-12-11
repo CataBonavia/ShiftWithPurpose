@@ -217,6 +217,8 @@
         return;
       }
       state.person = { first_name: v("cx-fname"), email: v("cx-email"), organisation: v("cx-org"), sector: v("cx-sector"), size: v("cx-size") };
+      // remember who they are on this device, so the full audit doesn't ask again
+      try { localStorage.setItem("sttc_profile", JSON.stringify({ name: state.person.first_name, email: state.person.email, org: state.person.organisation, term: state.term })); } catch (x) {}
       if (v("cx-website")) { showResults(false); return; }          // honeypot
       var btn = this.querySelector("button[type=submit]");
       btn.disabled = true;
@@ -257,22 +259,30 @@
       return '<li class="cxq-stage cxq-stage--' + s + '">' +
         '<span class="cxq-stage__num">' + (i + 1) + ' &middot; ' + esc(st.label) + '</span>' +
         '<span class="cxq-stage__name">' + esc(st.name) + '</span>' +
-        '<span class="cxq-stage__layer">' + esc(C.layers[st.layer].name) + '</span>' +
         '<span class="cxq-pill cxq-pill--' + s + '">' + esc(R.states[s].pill) + '</span>' +
       '</li>';
     }).join("");
 
     var stepCards = steps.map(function (si, k) {
-      var st = C.stages[si], s = STATES[a[si]], copy = C.layerCopy[st.layer][s];
+      var st = C.stages[si], s = STATES[a[si]], copy = C.stageCopy[st.id][s];
       var label = k < 2 ? R.stepLabels[k] : (a[si] === 2 ? R.stepLabels[2] : "And then this");
       return '<article class="hips-suspect">' +
         '<span class="hips-suspect__num">' + esc(label) + '</span>' +
         '<h3>' + esc(st.name) + '</h3>' +
-        '<p class="hips-suspect__hook accent">' + esc(st.label) + ' &middot; ' + esc(C.layers[st.layer].name) + ' &middot; ' + esc(R.states[s].label) + '</p>' +
+        '<p class="cxq-state cxq-state--' + s + '">' + esc(R.states[s].label) + '</p>' +
         '<p>' + esc(fill(copy.text)) + '</p>' +
         '<div class="hips-suspect__investigate"><span class="caption hips-suspect__label">Try this</span>' +
           '<p>' + esc(fill(copy.question)) + '</p></div>' +
       '</article>';
+    }).join("");
+
+    var layerRows = C.stages.map(function (st, i) {
+      var L = C.layers[st.layer], s = STATES[a[i]], lname = L.name.replace("× ", "");
+      return '<div class="cxq-lg__row" tabindex="0">' +
+        '<span class="cxq-lg__name">' + esc(lname) + '</span>' +
+        '<span class="cxq-lg__bar"><span class="cxq-lg__fill cxq-lg__fill--' + s + '" style="width:' + [18, 58, 100][a[i]] + '%"></span></span>' +
+        '<span class="cxq-lg__tip"><strong>' + esc(lname) + '</strong> ' + esc(C.layerHover[st.layer]) + '</span>' +
+      '</div>';
     }).join("");
 
     var goalBlock = withGoal
@@ -301,13 +311,20 @@
 
         '<h2 class="cxq-h2">Your three next steps</h2>' +
         stepCards +
+
+        '<h2 class="cxq-h2">' + esc(fill(R.layersHeading)) + '</h2>' +
+        '<p class="cxq-lg__intro">' + esc(R.layersHint) + '</p>' +
+        '<div class="cxq-lg">' + layerRows + '</div>' +
+
         goalBlock +
 
         '<div class="hips-cta">' +
           '<span class="caption hips-caption">' + esc(R.cta.eyebrow) + '</span>' +
           '<h2>' + esc(R.cta.headline) + '</h2>' +
-          '<p>' + esc(R.cta.body) + '</p>' +
-          '<a class="btn btn-sage" href="' + esc(S.bookingUrl) + '">' + esc(R.cta.button) + ' &rarr;</a>' +
+          '<p>' + esc(fill(R.cta.body)) + '</p>' +
+          '<div class="cxq-cta-buttons"><a class="btn btn-sage" href="' + esc(S.bookingUrl) + '">' + esc(R.cta.button) + ' &rarr;</a></div>' +
+          '<p class="cxq-cta-note">' + esc(R.cta.second) + ' <a class="cxq-cta-full" href="' + esc(fullAuditLink()) + '">' + esc(R.cta.fullButton) + ' &rarr;</a></p>' +
+          '<p class="cxq-cta-leave">' + esc(R.cta.leave) + '</p>' +
         '</div>' +
         '<p class="hips-backrow"><button class="hips-link hips-link--dark" id="cxq-restart">Retake the quiz</button></p>' +
       '</div>',
@@ -330,6 +347,11 @@
         });
       };
     }
+  }
+
+  function fullAuditLink() {
+    var q = "?t=" + state.term + (state.person && state.person.first_name ? "&n=" + encodeURIComponent(state.person.first_name) : "");
+    return S.fullAuditUrl + q;
   }
 
   /* ---------- sending ---------- */

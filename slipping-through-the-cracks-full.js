@@ -312,6 +312,7 @@
           '<span class="caption hips-caption">' + esc(R.cta.eyebrow) + '</span>' +
           '<h2>' + esc(R.cta.headline) + '</h2><p>' + esc(R.cta.body) + '</p>' +
           '<a class="btn btn-sage" href="' + esc(S.bookingUrl) + '">' + esc(R.cta.button) + ' &rarr;</a>' +
+          (R.cta.leave ? '<p class="cxq-cta-leave">' + esc(R.cta.leave) + '</p>' : '') +
         '</div>' +
         '<p class="hips-ps">' + esc(R.saveNote) + '</p>' +
       '</div>', "light");
