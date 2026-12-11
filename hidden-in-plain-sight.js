@@ -153,7 +153,7 @@
         '<div class="hips-field"><label for="hips-org">Organisation</label>' +
           '<input type="text" id="hips-org" name="organisation" autocomplete="organization"></div>' +
         '<input class="hips-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
-        '<label class="hips-check"><input type="checkbox" id="hips-consent" checked> <span>' + esc(Q.details.consent) + '</span></label>' +
+        '<label class="hips-check"><input type="checkbox" id="hips-consent"> <span>' + esc(Q.details.consent) + '</span></label>' +
         '<p class="hips-error" id="hips-err" role="alert" hidden></p>' +
         '<button class="btn ' + btnClass + '" type="submit">' + esc(buttonText) + ' &rarr;</button>' +
       '</form>'
@@ -242,6 +242,7 @@
           '<h2>' + esc(R.cta.headline) + '</h2>' +
           '<p>' + esc(R.cta.body) + '</p>' +
           '<a class="btn btn-sage" href="' + esc(S.bookingUrl) + '">' + esc(R.cta.button) + ' &rarr;</a>' +
+          (R.cta.second ? '<p class="hips-cta-second">' + esc(R.cta.second) + ' <a href="' + esc(S.workshopUrl || "contact.html") + '">' + esc(R.cta.secondLink) + '</a></p>' : "") +
         '</div>' +
         '<p class="hips-ps"><strong>PS:</strong> ' + esc(R.ps) + '</p>' +
         '<p><button class="hips-link hips-link--dark" id="hips-restart">Retake the quiz</button></p>' +
@@ -305,6 +306,7 @@
       ml.append("fields[suspect_1]", payload.suspect_1_name);
       ml.append("fields[suspect_2]", payload.suspect_2_name);
       ml.append("fields[suspect_3]", payload.suspect_3_name);
+      ml.append("fields[hips_results_url]", payload.results_url);
       if (payload.readiness) ml.append("fields[readiness]", payload.readiness);
       if (payload.situation) ml.append("fields[situation]", payload.situation);
       // every answer in one readable line, e.g. "Q1 Often; Q2 Absolutely; ..."

@@ -257,3 +257,7 @@
   .hips-intro, .hips-question-wrap, .hips-results { animation: none; }
   .hips-progress__fill, .hips-option { transition: none; }
 }
+
+/* Second line under the results button (free workshop note) */
+.hips-cta p.hips-cta-second { margin: 22px 0 0; font-size: 0.92rem; color: rgba(252, 252, 252, 0.7); }
+.hips-cta-second a { color: #ced78d; text-decoration: underline; }

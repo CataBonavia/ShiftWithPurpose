@@ -7,8 +7,11 @@ window.QUIZ = {
 
   /* ---------- SETTINGS ---------- */
   settings: {
-    // Where the "Book your free workshop" button goes
-    bookingUrl: "contact.html",
+    // Where the main results button goes (the Revenue Lab waitlist)
+    bookingUrl: "revenue-lab.html#waitlist",
+
+    // Where the "free workshop" link under the button goes
+    workshopUrl: "contact.html",
 
     // Zapier (or Make / n8n) "Catch Hook" URL. Every completed quiz is sent here,
     // and Zapier adds the person to MailerLite AND creates a row in Notion.
@@ -114,10 +117,12 @@ window.QUIZ = {
     intro: "We haven't found a magic money tree. Yet. But based on your answers, these are the three places we'd investigate first.",
     ps: "Don't overthink your results. You don't need the answer yet. This is about looking at your organisation differently.",
     cta: {
-      eyebrow: "The Uncovered Opportunities Workshop",
+      eyebrow: "The Revenue Lab waitlist",
       headline: "Want to find out what your suspects could become?",
-      body: "A free 45-minute session. We take your three suspects, look at what you already have, and work out which opportunity is actually worth exploring first.",
-      button: "Book your free workshop"
+      body: "I'm planning Revenue Lab for July 2027: fourteen weeks to turn what you already have into a tested offer, ready to become a new income stream. Join the waitlist to be the first to hear if and when it opens, with no commitment.",
+      button: "Join the waitlist",
+      second: "Prefer to talk it through first? From mid-January I'll be cuddling a new baby, so free 45-minute workshops are available again from March.",
+      secondLink: "Get in touch"
     }
   },
 

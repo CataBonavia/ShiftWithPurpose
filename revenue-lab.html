@@ -1033,6 +1033,19 @@
       margin-bottom: 12px;
     }
     .lab-waitlist p { font-size: 1rem; color: rgba(255,255,255,0.6); margin-bottom: 28px; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .lab-wl-form { max-width: 520px; margin: 0 auto; text-align: left; }
+    .lab-wl-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 560px) { .lab-wl-row { grid-template-columns: 1fr; } }
+    .lab-wl-form label { display: block; font-size: 0.88rem; font-weight: 600; color: var(--lab-white); margin-bottom: 14px; }
+    .lab-wl-form input[type="text"], .lab-wl-form input[type="email"] { display: block; width: 100%; margin-top: 6px; padding: 12px 14px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.06); color: var(--lab-white); font: inherit; font-weight: 400; }
+    .lab-wl-pref { border: 0; padding: 0; margin: 4px 0 14px; }
+    .lab-wl-pref legend { font-size: 0.88rem; font-weight: 600; color: var(--lab-white); margin-bottom: 8px; }
+    .lab-wl-pref label { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; margin: 0 18px 8px 0; }
+    .lab-wl-hp { position: absolute; left: -9999px; }
+    .lab-waitlist p.lab-wl-small { font-size: 0.8rem; color: rgba(255,255,255,0.5); margin: 0 0 18px; max-width: none; }
+    .lab-wl-small a { color: var(--lab-lime); }
+    .lab-waitlist p.lab-wl-error { color: var(--lab-orchid); font-size: 0.88rem; margin: 0 0 14px; }
+    .lab-waitlist p.lab-wl-done { color: var(--lab-lime); font-size: 1.05rem; margin: 0 auto; }
     .lab-waitlist__sign { margin-top: 40px; font-size: 0.92rem; color: rgba(255,255,255,0.35); }
     .lab-waitlist__sign strong { display: block; font-size: 1rem; color: rgba(255,255,255,0.55); margin-top: 4px; font-style: italic; }
 
@@ -1119,8 +1132,8 @@
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <div class="lab-nav__cta">
-      <span class="lab-nav__label">Limited spots in 2026</span>
-      <a href="contact.html" class="lab-btn lab-btn--orchid">Apply now &rarr;</a>
+      <span class="lab-nav__label">Planning for July 2027</span>
+      <a href="#waitlist" class="lab-btn lab-btn--orchid">Join the waitlist &rarr;</a>
     </div>
   </div>
 </nav>
@@ -1136,7 +1149,7 @@
       <h1>For CEOs and COOs ready to reduce their reliance on grants and philanthropy.</h1>
       <p class="lab-hero__sub">Over fourteen weeks we build one new revenue stream; from first idea to market test. You leave with the evidence, the business case, and the equipment to take it forward.</p>
       <div class="lab-hero__cta-group">
-        <a href="contact.html" class="lab-btn lab-btn--orchid lab-btn--lg">Apply now &rarr;</a>
+        <a href="#waitlist" class="lab-btn lab-btn--orchid lab-btn--lg">Join the July 2027 waitlist &rarr;</a>
       </div>
     </div>
     <div class="lab-hero__photo">
@@ -1230,7 +1243,7 @@
       <p>And when the landlord decides to move on, the whole thing goes with them.</p>
     </div>
     <div style="margin-top: 36px; display: flex; gap: 16px; flex-wrap: wrap;">
-      <a href="contact.html" class="lab-btn lab-btn--orchid">Book a discovery call &rarr;</a>
+      <a href="#waitlist" class="lab-btn lab-btn--orchid">Join the waitlist &rarr;</a>
       <a href="hidden-in-plain-sight.html" class="lab-btn lab-btn--outline-navy">Not sure where to start? Take the quiz first</a>
     </div>
   </div>
@@ -1290,7 +1303,7 @@
       <div class="lab-approach__offer-type" style="color: var(--lab-white);">A new market entry</div>
     </div>
     <div style="margin-top: 48px;">
-      <a href="contact.html" class="lab-btn lab-btn--orchid">Book a discovery call &rarr;</a>
+      <a href="#waitlist" class="lab-btn lab-btn--orchid">Join the waitlist &rarr;</a>
     </div>
   </div>
 </section>
@@ -1875,7 +1888,7 @@
       <div class="lab-investment-card__name">14 weeks. One new revenue stream.</div>
       <div class="lab-investment-card__desc">From first idea to market test.</div>
       <div class="lab-investment-card__price">$12,000</div>
-      <div class="lab-investment-card__price-note">2026 investment. Increasing in 2027. Fixed fee. Fixed scope. No surprise invoices.</div>
+      <div class="lab-investment-card__price-note">Fixed fee. Fixed scope. No surprise invoices.</div>
       <div class="lab-investment-card__inclusions">
         <div class="lab-investment-card__inclusion">Opportunity Map and Three Futures</div>
         <div class="lab-investment-card__inclusion">One tested offer; designed, costed and priced</div>
@@ -1883,8 +1896,8 @@
         <div class="lab-investment-card__inclusion">Four pieces of equipment to sell and deliver it</div>
         <div class="lab-investment-card__inclusion">90-day roadmap built for your team and constraints</div>
       </div>
-      <a href="contact.html" class="lab-btn lab-btn--orchid lab-btn--lg">Apply now &rarr;</a>
-      <p style="margin-top: 14px; font-size: 0.8rem; color: rgba(255,255,255,0.3);">First conversation is free and commits you to nothing.</p>
+      <a href="#waitlist" class="lab-btn lab-btn--orchid lab-btn--lg">Join the waitlist &rarr;</a>
+      <p style="margin-top: 14px; font-size: 0.8rem; color: rgba(255,255,255,0.3);">Joining the waitlist is free and commits you to nothing.</p>
     </div>
   </div>
 </section>
@@ -1919,8 +1932,8 @@
       </div>
     </div>
     <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-top: 12px;">
-      <a href="contact.html" class="lab-btn lab-btn--orchid lab-btn--lg">Book a discovery call &rarr;</a>
-      <a href="slipping-through-the-cracks.html" class="lab-btn lab-btn--outline-white">Find what&rsquo;s hiding in your org first</a>
+      <a href="#waitlist" class="lab-btn lab-btn--orchid lab-btn--lg">Join the waitlist &rarr;</a>
+      <a href="hidden-in-plain-sight.html" class="lab-btn lab-btn--outline-white">Find what&rsquo;s hiding in your org first</a>
     </div>
   </div>
 </section>
@@ -1929,10 +1942,61 @@
 <!-- ============================================================
      WAITLIST
 ============================================================ -->
-<section class="lab-section lab-section--navy lab-waitlist">
-  <h2>Not this year?</h2>
-  <p>If the timing isn&rsquo;t right; join the 2027 waitlist. You&rsquo;ll be first to hear when the next round opens; and first to hear about the group program for organisations earlier in the journey.</p>
-  <a href="contact.html" class="lab-btn lab-btn--outline-white">Join the 2027 waitlist</a>
+<section class="lab-section lab-section--navy lab-waitlist" id="waitlist">
+  <h2>Join the Revenue Lab waitlist</h2>
+  <p>I&rsquo;m planning Revenue Lab for July 2027, and the waitlist will help me decide whether it runs, and in what shape, 1:1 or a small group. Join it and you&rsquo;ll be the first to hear, with no commitment.</p>
+  <form class="lab-wl-form" id="lab-wl-form" novalidate>
+    <div class="lab-wl-row">
+      <label>First name<input type="text" name="name" autocomplete="given-name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+    </div>
+    <label>Organisation<input type="text" name="company" autocomplete="organization"></label>
+    <fieldset class="lab-wl-pref">
+      <legend>Which would suit you best?</legend>
+      <label><input type="radio" name="pref" value="1:1"> 1:1 with Cata</label>
+      <label><input type="radio" name="pref" value="Small group"> A small group</label>
+      <label><input type="radio" name="pref" value="Not sure yet" checked> Not sure yet</label>
+    </fieldset>
+    <input class="lab-wl-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="lab-wl-small">You&rsquo;ll get a quick email to confirm. I&rsquo;ll only email you about Revenue Lab, and you can unsubscribe any time. <a href="privacy.html">Privacy</a></p>
+    <p class="lab-wl-error" id="lab-wl-error" role="alert" hidden></p>
+    <button type="submit" class="lab-btn lab-btn--orchid">Join the waitlist &rarr;</button>
+  </form>
+  <p class="lab-wl-done" id="lab-wl-done" role="status" hidden>Thank you! Check your inbox and click the link to confirm, and you&rsquo;re on the waitlist.</p>
+  <script>
+  (function () {
+    var form = document.getElementById("lab-wl-form");
+    if (!form) return;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var err = document.getElementById("lab-wl-error");
+      var el = form.elements, name = el["name"].value.trim(), email = el["email"].value.trim();
+      if (el["website"].value) return;
+      if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        err.textContent = "Please add your first name and a valid email.";
+        err.hidden = false;
+        return;
+      }
+      err.hidden = true;
+      var pref = form.querySelector('input[name="pref"]:checked');
+      var data = new URLSearchParams();
+      data.append("fields[name]", name);
+      data.append("fields[email]", email);
+      data.append("fields[company]", el["company"].value.trim());
+      data.append("fields[revenue_lab_preference]", pref ? pref.value : "");
+      data.append("ml-submit", "1");
+      data.append("anticsrf", "true");
+      var btn = form.querySelector("button");
+      btn.disabled = true;
+      fetch("https://assets.mailerlite.com/jsonp/1241699/forms/205369854495032930/subscribe", { method: "POST", mode: "no-cors", body: data })
+        ["catch"](function () {})
+        .then(function () {
+          form.hidden = true;
+          document.getElementById("lab-wl-done").hidden = false;
+        });
+    });
+  })();
+  </script>
   <div class="lab-waitlist__sign">
     See you soon,
     <strong>Cata</strong>
