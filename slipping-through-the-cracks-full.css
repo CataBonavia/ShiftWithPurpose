@@ -1,0 +1,94 @@
+/* =============================================================
+   Slipping Through the Cracks: the full audit
+   Extras on top of hidden-in-plain-sight.css and slipping-through-the-cracks.css
+   ============================================================= */
+
+/* stage screens */
+.fa-context { margin-bottom: 8px; }
+.fa-scalehelp {
+  font-size: 0.92rem;
+  color: rgba(252, 252, 252, 0.75) !important;
+  background: rgba(252, 252, 252, 0.06);
+  border-left: 3px solid var(--color-sage);
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin: 18px 0 0;
+}
+.fa-items { margin: 28px 0 30px; display: grid; gap: 14px; }
+.fa-item {
+  background: rgba(252, 252, 252, 0.05);
+  border: 1px solid rgba(252, 252, 252, 0.12);
+  border-radius: var(--radius);
+  padding: 18px 18px 16px;
+}
+.fa-item__text { color: var(--color-white) !important; font-size: 1.02rem; line-height: 1.5; margin: 0 0 14px; }
+.fa-seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.fa-seg__btn {
+  background: transparent;
+  border: 1.5px solid rgba(252, 252, 252, 0.22);
+  border-radius: 999px;
+  color: rgba(252, 252, 252, 0.88);
+  font-family: var(--font-main);
+  font-size: 0.88rem;
+  line-height: 1.25;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+.fa-seg__btn:hover { border-color: rgba(252, 252, 252, 0.45); background: rgba(252, 252, 252, 0.06); }
+.fa-seg__btn.is-selected { background: var(--color-sage); border-color: var(--color-sage); color: var(--color-navy); font-weight: 600; }
+.fa-seg__btn:focus-visible { outline: 3px solid var(--color-sage); outline-offset: 2px; }
+
+/* setup and finish */
+.fa-setup-q { color: var(--color-white) !important; font-weight: 600; margin: 8px 0 0; }
+.fa-terms { margin: 14px 0 24px; }
+.fa-notes {
+  background: rgba(252, 252, 252, 0.08);
+  border-color: rgba(252, 252, 252, 0.2);
+  color: var(--color-white);
+  margin-top: 18px;
+}
+.fa-sending { color: rgba(252, 252, 252, 0.8) !important; margin: 0 0 22px; }
+.fa-inline { display: inline; padding: 0; text-decoration: underline; }
+
+/* results: stage rows and layer cards */
+.fa-row {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px 20px;
+  margin-bottom: 14px;
+}
+.fa-row__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 14px; }
+.fa-row__head h3 { margin: 2px 0 0; }
+.fa-row__label { font-family: var(--font-caption); font-size: 0.75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--color-text-mid); }
+.fa-row p { margin-bottom: 0; }
+.fa-layer__sub { font-size: 0.9rem; color: var(--color-text-mid); margin: 4px 0 0 !important; }
+.fa-layer .hips-suspect__num { margin-bottom: 10px; }
+
+.fa-band {
+  flex: none;
+  font-family: var(--font-caption);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  border-radius: 999px;
+  padding: 5px 12px;
+}
+.fa-band--foundation  { background: #FDF3E7; color: #7A4F00; }
+.fa-band--emerging    { background: #EEF4E0; color: #3D5200; }
+.fa-band--developing  { background: #E8EEF6; color: #193550; }
+.fa-band--compounding { background: #F5EAF8; color: #6B2F7A; }
+
+.fa-bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: var(--color-border); gap: 2px; }
+.fa-bar__seg--designed { background: var(--color-sage); }
+.fa-bar__seg--people   { background: var(--color-primary); opacity: .55; }
+.fa-bar__seg--notyet   { background: #E9C48A; }
+.fa-bar__key { font-size: 0.82rem; color: var(--color-text-mid); margin: 8px 0 14px !important; }
+.fa-bar__of { opacity: .7; }
+
+@media (max-width: 640px) {
+  .fa-seg { grid-template-columns: 1fr; }
+  .fa-row { padding: 22px 20px 16px; }
+  .fa-row__head { flex-direction: column; gap: 8px; }
+}
