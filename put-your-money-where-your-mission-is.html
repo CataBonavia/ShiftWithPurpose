@@ -1,0 +1,346 @@
+﻿<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <!-- Google Analytics — loads only after cookie consent -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    function swp_loadGA() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-NR1ZB5W4N5';
+      document.head.appendChild(s);
+      s.onload = function() { gtag('js', new Date()); gtag('config', 'G-NR1ZB5W4N5'); };
+    }
+    if (localStorage.getItem('swp_cookie_consent') === 'accepted') { swp_loadGA(); }
+  </script>
+
+  <!-- MailerLite Universal -->
+  <script>
+    (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+    .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+    n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+    (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+    ml('account', '1241699');
+  </script>
+  <!-- End MailerLite Universal -->
+
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png" />
+  <link rel="shortcut icon" href="images/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Put Your Money Where Your Mission Is: a free budget game for leadership teams | SHiFT with Purpose</title>
+  <meta name="description" content="A free printable budget game for purpose-led leadership teams. Vote with play money as a leader, a customer and a staff member, then decide what to grow, fix or let go. Sent straight to your inbox." />
+  <link rel="canonical" href="https://www.shiftwithpurpose.com.au/put-your-money-where-your-mission-is" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.shiftwithpurpose.com.au/put-your-money-where-your-mission-is" />
+  <meta property="og:title" content="Put Your Money Where Your Mission Is | SHiFT with Purpose" />
+  <meta property="og:description" content="A free printable budget game for leadership teams. Find out what stays in the budget, what grows and what goes." />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    .pymm-hero { background: var(--color-navy); padding: 72px 0 80px; }
+    .pymm-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center; }
+    @media (max-width: 860px) { .pymm-grid { grid-template-columns: 1fr; gap: 40px; } }
+    .pymm-check { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
+    .pymm-check-icon { width: 22px; height: 22px; border-radius: 50%; background: var(--color-sage); display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; font-size: 0.72rem; font-weight: 700; color: var(--color-navy); }
+    .pymm-form-card { background: var(--color-white); border-radius: 16px; padding: 36px 32px; box-shadow: 0 8px 40px rgba(0,0,0,0.25); }
+    .pymm-form label { display: block; font-size: 0.88rem; font-weight: 600; color: var(--color-navy); margin-bottom: 14px; }
+    .pymm-form input[type="text"], .pymm-form input[type="email"] { display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 12px 16px; border-radius: 8px; border: 1px solid #d5cce8; background: #fff; color: var(--color-navy); font: inherit; font-weight: 400; }
+    .pymm-form input:focus { outline: 2px solid var(--color-orchid); outline-offset: 2px; }
+    .pymm-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+    .pymm-small { font-size: 0.8rem; color: rgba(25,53,80,0.6); line-height: 1.6; margin: 4px 0 16px; }
+    .pymm-small a { color: var(--color-navy); text-decoration: underline; }
+    .pymm-error { color: #b00020; font-size: 0.88rem; margin: 0 0 12px; }
+    .pymm-form button { width: 100%; background: var(--color-orchid); color: #fff; border: none; border-radius: 8px; padding: 14px 24px; font: inherit; font-weight: 700; font-size: 0.95rem; cursor: pointer; }
+    .pymm-form button:hover { opacity: 0.9; }
+    .pymm-form button:disabled { opacity: 0.6; cursor: default; }
+    .pymm-done h3 { color: var(--color-navy); font-size: 1.15rem; margin-bottom: 10px; }
+    .pymm-done p { color: var(--color-navy); font-size: 0.95rem; line-height: 1.65; }
+    .pymm-reader { margin-top: 20px; padding-top: 16px; border-top: 1px solid #ece6f0; font-size: 0.85rem; color: rgba(25,53,80,0.7); line-height: 1.6; }
+    .pymm-what { padding: 72px 0; background: #f5f3ee; }
+    .pymm-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 40px; }
+    .pymm-card { background: var(--color-white); border-radius: 12px; padding: 22px 24px; border: 1px solid #e3ded3; }
+    .pymm-card h4 { margin-bottom: 6px; }
+    .pymm-card p { font-size: 0.9rem; color: var(--color-text-mid); margin: 0; line-height: 1.6; }
+    .pymm-band { height: 6px; border-radius: 3px; margin-bottom: 14px; width: 48px; }
+    .pymm-scale { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    .pymm-scale span { padding: 8px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; background: #fff; border: 1px solid #e3ded3; color: var(--color-navy); }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="images/logo-light.png" alt="SHiFT with Purpose" style="height:44px;" />
+      </a>
+      <ul class="nav__links">
+        <li><a href="about.html">About</a></li>
+        <li>
+          <a href="methodology.html" class="has-dropdown">Methodology</a>
+          <ul class="nav__dropdown">
+            <li><a href="methodology.html#shift-method">SHiFT Method</a></li>
+            <li><a href="methodology.html#think-then-ai">Think Then AI</a></li>
+            <li><a href="methodology.html#experience-architecture-framework">Experience Architecture Framework</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="services.html" class="has-dropdown">Services</a>
+          <ul class="nav__dropdown">
+            <li><a href="catalyst.html">The SHiFT Catalyst</a></li>
+            <li><a href="revenue-lab.html">The Revenue Lab</a></li>
+            <li><a href="partnership.html">Your Growth Partner</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="blog.html" class="has-dropdown">Insights</a>
+          <ul class="nav__dropdown">
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="case-studies.html">Client Stories</a></li>
+            <li><a href="blog.html">Mighty Shifts Archive</a></li>
+            <li><a href="slipping-through-the-cracks.html">Customer Retention Quiz</a></li><li><a href="hidden-in-plain-sight.html">Revenue Streams Quiz</a></li>
+          </ul>
+        </li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav__cta">
+        <a href="contact.html" class="btn btn-primary">Book a Discovery Call</a>
+      </div>
+      <div class="nav__toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO + FORM
+       ============================================================ -->
+  <section class="pymm-hero">
+    <div class="container">
+      <div class="pymm-grid">
+
+        <div>
+          <span class="caption" style="color: var(--color-sage);">Free printable game</span>
+          <h1 style="color: var(--color-white); margin-top: 16px; margin-bottom: 20px; font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.2;">
+            Put your money where your mission is.
+          </h1>
+          <p style="color: rgba(252,252,252,0.85); font-size: 1.05rem; line-height: 1.75; margin-bottom: 32px;">
+            When everything in the budget feels important, nothing gets cut. This game helps your leadership team decide what stays, what grows and what goes, using play money and three points of view.
+          </p>
+          <div class="pymm-check">
+            <div class="pymm-check-icon">&#10003;</div>
+            <p style="color: rgba(255,255,255,0.85); margin: 0; line-height: 1.6;"><strong style="color: white;">Stop funding things out of habit.</strong> Spot the initiatives that are only there because they always have been, including the ones a grant talked you into, and free up that money.</p>
+          </div>
+          <div class="pymm-check">
+            <div class="pymm-check-icon">&#10003;</div>
+            <p style="color: rgba(255,255,255,0.85); margin: 0; line-height: 1.6;"><strong style="color: white;">See your budget through your customers' and staff's eyes.</strong> Find the gaps between what leaders want to fund and what the people you serve and employ actually value.</p>
+          </div>
+          <div class="pymm-check">
+            <div class="pymm-check-icon">&#10003;</div>
+            <p style="color: rgba(255,255,255,0.85); margin: 0; line-height: 1.6;"><strong style="color: white;">Leave with a decision on every initiative.</strong> Grow it, fix it or let it go, agreed by the team who has to make it happen.</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="pymm-form-card">
+            <p style="font-family: var(--font-caption); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-orchid); margin-bottom: 8px;">Get the free game kit</p>
+            <h2 style="font-size: 1.35rem; color: var(--color-navy); margin-bottom: 8px; line-height: 1.3;">Send it to my inbox</h2>
+            <p style="font-size: 0.9rem; color: rgba(25,53,80,0.65); margin-bottom: 24px; line-height: 1.6;">Add your name and email. You&rsquo;ll get a quick email to confirm, then the 11-page kit is on its way.</p>
+
+            <form class="pymm-form" id="pymm-form" novalidate>
+              <label>First name<input type="text" name="name" autocomplete="given-name" required></label>
+              <label>Email<input type="email" name="email" autocomplete="email" required></label>
+              <label>Organisation <span style="font-weight: 400; opacity: 0.6;">(optional)</span><input type="text" name="company" autocomplete="organization"></label>
+              <input class="pymm-hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <p class="pymm-small">You&rsquo;ll also get the Mighty SHiFT, my emails on purpose-led growth. Unsubscribe any time. <a href="privacy.html">Privacy</a></p>
+              <p class="pymm-error" id="pymm-error" role="alert" hidden></p>
+              <button type="submit">Send me the game &rarr;</button>
+            </form>
+            <div class="pymm-done" id="pymm-done" role="status" hidden>
+              <h3>It&rsquo;s on its way.</h3>
+              <p>Check your inbox and click the link to confirm your email. The kit arrives straight after.</p>
+            </div>
+            <p class="pymm-reader">Already reading the Mighty SHiFT? You&rsquo;ll find the kit in your inbox, no form needed.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHAT'S INSIDE
+       ============================================================ -->
+  <section class="pymm-what">
+    <div class="container">
+      <div class="section-header section-header--center" style="margin-bottom: 0;">
+        <span class="caption">What&rsquo;s inside the kit</span>
+        <h2 style="margin-top: 12px;">Everything you need to run it, ready to print</h2>
+        <p style="margin-top: 12px; max-width: 620px; margin-left: auto; margin-right: auto;">Print it in colour, cut out the money and book an hour with your team.</p>
+      </div>
+      <div class="pymm-cards">
+        <div class="pymm-card">
+          <div class="pymm-band" style="background: var(--color-navy);"></div>
+          <h4>Prepare and play</h4>
+          <p>Five steps to set up the room and four rounds to play, with tips for whoever is facilitating.</p>
+        </div>
+        <div class="pymm-card">
+          <div class="pymm-band" style="background: var(--color-orchid);"></div>
+          <h4>The money</h4>
+          <p>Nine bills per player: navy as a leader, pink as a customer, lime as a staff member. You write the amounts and finish the sentence &ldquo;Because&hellip;&rdquo;.</p>
+        </div>
+        <div class="pymm-card">
+          <div class="pymm-band" style="background: var(--color-sage);"></div>
+          <h4>Initiative cards and a wildcard</h4>
+          <p>One card for each initiative you run now, plus a wildcard for the idea your team keeps talking about but has never funded.</p>
+        </div>
+        <div class="pymm-card">
+          <div class="pymm-band" style="background: var(--color-navy);"></div>
+          <h4>Tally sheet</h4>
+          <p>See where the room would spend the money next to where you actually spend it. The gaps are where the good conversations start.</p>
+        </div>
+        <div class="pymm-card">
+          <div class="pymm-band" style="background: var(--color-orchid);"></div>
+          <h4>Two tests</h4>
+          <p>If we weren&rsquo;t already doing this, would we start it today? If there wasn&rsquo;t a grant to pay for this, would we still do it?</p>
+        </div>
+        <div class="pymm-card">
+          <div class="pymm-band" style="background: var(--color-sage);"></div>
+          <h4>Decision board</h4>
+          <p>Move every initiative into Keep and grow, Keep and fix, or Let go.</p>
+        </div>
+      </div>
+
+      <div style="max-width: 720px; margin: 56px auto 0; text-align: center;">
+        <span class="caption">The love check</span>
+        <h3 style="margin-top: 12px; margin-bottom: 12px;">How will your customers and staff feel about it?</h3>
+        <div class="pymm-scale" style="justify-content: center;">
+          <span>1 Resent it</span><span>2 Dislike it</span><span style="background: var(--color-sage);">4 Like it</span><span style="background: var(--color-orchid); color: #fff; border-color: var(--color-orchid);">5 Love it</span>
+        </div>
+        <p style="margin-top: 16px; line-height: 1.7;">There&rsquo;s no 3, on purpose. It makes you pick a side. Put more into the ones people love, and keep working on the rest until they get there.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NEXT STEP
+       ============================================================ -->
+  <section class="section" style="padding: 64px 0; background: var(--color-navy);">
+    <div class="container" style="max-width: 720px; text-align: center;">
+      <span class="caption" style="color: var(--color-sage);">After the game</span>
+      <h2 style="color: var(--color-white); margin-top: 12px; margin-bottom: 16px;">The money told you something. Now what?</h2>
+      <p style="color: rgba(255,255,255,0.75); margin-bottom: 16px; line-height: 1.75;">If the game shows you gaps you&rsquo;re not sure how to close, book a discovery call and we&rsquo;ll work out what to grow, what to fix and what to let go.</p>
+      <p style="color: rgba(255,255,255,0.6); margin-bottom: 32px; line-height: 1.75; font-size: 0.92rem;">A little note on timing: from mid-January I&rsquo;ll be cuddling a new baby, so calls are available again from March.</p>
+      <a href="contact.html" class="btn btn-sage">Book a discovery call &rarr;</a>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__logo"><img src="images/SHiFT%20With%20Purpose%20-%20logo%20for%20dark%20backgrounds.png" alt="SHiFT with Purpose" style="height:52px;" /></div>
+          <p class="footer__tagline">Purpose-led organisations shouldn&rsquo;t have to choose between impact and innovation.</p>
+          <div class="footer__social">
+            <a href="https://www.linkedin.com/in/catalina-bonavia/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a href="https://www.instagram.com/shiftwithpurpose/" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div class="footer__col"><h4>Services</h4><ul><li><a href="catalyst.html">SHiFT Catalyst</a></li><li><a href="spark.html">SHiFT Spark</a></li><li><a href="partnership.html">SHiFT Partnership</a></li><li><a href="revenue-lab.html">Revenue Lab</a></li><li><a href="ai-amplifier.html">AI Impact Amplifier</a></li></ul></div>
+        <div class="footer__col"><h4>Company</h4><ul><li><a href="about.html">About Cata</a></li><li><a href="methodology.html">Methodology</a></li><li><a href="blog.html">Insights</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy Policy</a></li></ul></div>
+        <div class="footer__col"><h4>Start here</h4><ul><li><a href="contact.html">Discovery Call</a></li><li><a href="slipping-through-the-cracks.html">Customer Retention Quiz</a></li><li><a href="hidden-in-plain-sight.html">Revenue Streams Quiz</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 SHiFT with Purpose. ABN: 43 326 330 421. All rights reserved.</span>
+        <span>Melbourne, Australia &nbsp;|&nbsp; <a href="mailto:hello@shiftwithpurpose.com.au" style="color: rgba(255,255,255,0.4); text-decoration: underline;">hello@shiftwithpurpose.com.au</a> &nbsp;|&nbsp; <a href="#" id="swp-cookie-prefs" style="color: rgba(255,255,255,0.4); text-decoration: underline;">Cookie preferences</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile nav toggle -->
+  <script>
+    (function() {
+      var toggle = document.querySelector('.nav__toggle');
+      var nav    = document.querySelector('.nav');
+      if (!toggle || !nav) return;
+      toggle.addEventListener('click', function(e) {
+        e.stopPropagation();
+        nav.classList.toggle('nav--open');
+        toggle.setAttribute('aria-label', nav.classList.contains('nav--open') ? 'Close menu' : 'Open menu');
+      });
+      document.addEventListener('click', function(e) { if (!nav.contains(e.target)) nav.classList.remove('nav--open'); });
+      document.querySelectorAll('.nav__links a').forEach(function(link) { link.addEventListener('click', function() { nav.classList.remove('nav--open'); }); });
+    })();
+  </script>
+
+  <!-- Download form -->
+  <script>
+  (function () {
+    var form = document.getElementById("pymm-form");
+    if (!form) return;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var err = document.getElementById("pymm-error");
+      var el = form.elements, name = el["name"].value.trim(), email = el["email"].value.trim();
+      if (el["website"].value) return;
+      if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        err.textContent = "Please add your first name and a valid email.";
+        err.hidden = false;
+        return;
+      }
+      err.hidden = true;
+      var data = new URLSearchParams();
+      data.append("fields[name]", name);
+      data.append("fields[email]", email);
+      data.append("fields[company]", el["company"].value.trim());
+      data.append("ml-submit", "1");
+      data.append("anticsrf", "true");
+      var btn = form.querySelector("button");
+      btn.disabled = true;
+      fetch("https://assets.mailerlite.com/jsonp/1241699/forms/206974351666316366/subscribe", { method: "POST", mode: "no-cors", body: data })
+        ["catch"](function () {})
+        .then(function () {
+          form.hidden = true;
+          document.getElementById("pymm-done").hidden = false;
+        });
+    });
+  })();
+  </script>
+
+  <!-- Cookie consent -->
+  <div id="swp-cookie-banner" style="display:none; position:fixed; bottom:0; left:0; right:0; z-index:9999; background:var(--color-primary-dark); padding:20px 32px; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; box-shadow:0 -2px 24px rgba(0,0,0,0.25);">
+    <p style="color:rgba(255,255,255,0.85); font-size:0.9rem; line-height:1.65; margin:0; max-width:660px;">We use cookies to understand how people find and use this site (Google Analytics). No advertising trackers. No data sold. <a href="privacy.html" style="color:var(--color-sage); text-decoration:underline;">Privacy policy</a></p>
+    <div style="display:flex; gap:12px; flex-shrink:0;">
+      <button id="swp-cookie-decline" style="background:transparent; border:1px solid rgba(255,255,255,0.25); color:rgba(255,255,255,0.65); padding:10px 22px; border-radius:6px; cursor:pointer; font-size:0.88rem; font-family:inherit;">Decline</button>
+      <button id="swp-cookie-accept" style="background:var(--color-sage); border:none; color:var(--color-navy); padding:10px 22px; border-radius:6px; cursor:pointer; font-size:0.88rem; font-weight:700; font-family:inherit;">Accept</button>
+    </div>
+  </div>
+  <script>
+    (function() {
+      var KEY = 'swp_cookie_consent';
+      var banner = document.getElementById('swp-cookie-banner');
+      if (!localStorage.getItem(KEY) && banner) banner.style.display = 'flex';
+      var a = document.getElementById('swp-cookie-accept');
+      var d = document.getElementById('swp-cookie-decline');
+      var p = document.getElementById('swp-cookie-prefs');
+      if (a) a.addEventListener('click', function() { localStorage.setItem(KEY, 'accepted'); if (banner) banner.style.display = 'none'; if (typeof swp_loadGA === 'function') swp_loadGA(); });
+      if (d) d.addEventListener('click', function() { localStorage.setItem(KEY, 'declined'); if (banner) banner.style.display = 'none'; });
+      if (p) p.addEventListener('click', function(e) { e.preventDefault(); localStorage.removeItem(KEY); if (banner) banner.style.display = 'flex'; });
+    })();
+  </script>
+
+  <script src="acknowledgement.js"></script>
+</body>
+</html>
